@@ -1,0 +1,12 @@
+{
+  "persistence_enabled": true,
+  "notifications_default": false,
+  "schema": {
+    "player": "string",
+    "game": "string",
+    "score": "number",
+    "updated_at": "string"
+  },
+  "public_read": ["player", "game", "score", "updated_at"],
+  "public_write": ["player", "game", "score", "updated_at"]
+}
